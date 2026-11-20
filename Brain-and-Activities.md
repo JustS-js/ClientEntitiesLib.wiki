@@ -131,6 +131,6 @@ So a plain `ClientEntity` swims, looks at entities within 4 blocks, flees from i
 
 ## Rules for client brains
 
-- **Only client behaviors.** Every behavior in a `ClientBrain` must implement `ClientBehaviorControl` (all classes in `justs_js.cel.client.api.behaviour` do). Vanilla behaviors such as `RandomStroll` or `LookAtTargetSink` run against a `ServerLevel` and cannot be used. The brain throws `IllegalArgumentException` when it is built with a vanilla behavior, naming the activity and class.
+- **Only client behaviors.** Every behavior in a `ClientBrain` must implement `ClientBehaviorControl` (all classes in `justs_js.cel.client.api.behavior` do). Vanilla behaviors such as `RandomStroll` or `LookAtTargetSink` run against a `ServerLevel` and cannot be used. The brain throws `IllegalArgumentException` when it is built with a vanilla behavior, naming the activity and class.
 - **Only client sensors.** Sensors must be `ClientSensorType`s of `ClientSensor`s. See [[Sensors]].
 - **Client thread.** The brain ticks on the client thread. Do not touch it from other threads.
