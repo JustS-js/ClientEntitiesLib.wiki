@@ -26,7 +26,7 @@ Client entities, their brains and the controller are not thread-safe. Create, ch
 
 ## Client behaviors and sensors only
 
-A client brain cannot run vanilla behaviors or sensors; they expect a `ServerLevel`. Use the classes from `justs_js.cel.client.api.behaviour` and `justs_js.cel.client.api.sensor`, or write your own based on `ClientBehavior`, `ClientOneShot` and `ClientSensor`. See [[Behaviors]] and [[Sensors]].
+A client brain cannot run vanilla behaviors or sensors; they expect a `ServerLevel`. Use the classes from `justs_js.cel.client.api.behavior` and `justs_js.cel.client.api.sensor`, or write your own based on `ClientBehavior`, `ClientOneShot` and `ClientSensor`. See [[Behaviors]] and [[Sensors]].
 
 ## Lithium
 
