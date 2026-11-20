@@ -2,7 +2,7 @@
 
 Behaviors can be described in JSON (or any format with a `DynamicOps`, such as NBT) and decoded with Mojang's codecs. This lets you, or the people who use your mod, change what an entity does without changing Java code.
 
-The classes are in `justs_js.cel.client.api.behaviour.type`:
+The classes are in `justs_js.cel.client.api.behavior.type`:
 
 | Class | Role |
 |---|---|
